@@ -1,6 +1,6 @@
 ### Requirements
 
-- Angular >=1.2.18
+- Angular >=1.8.3
 - ngSanitize module
 - jQuery ( optional for older browser support )
 - Bootstrap (v3)/Select2/Selectize CSS as appropriate
